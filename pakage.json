@@ -1,1 +1,9 @@
-
+{
+  "name": "delta-core-api",
+  "version": "1.0.0",
+  "main": "api.js",
+  "dependencies": {
+    "mongoose": "^8.0.0",
+    "node-fetch": "^2.7.0"
+  }
+}
